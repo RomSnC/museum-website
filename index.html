@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Базова комп’ютерна грамотність, 1 курс – Software and Computer Museum</title>
+<meta name="description" content="Безкоштовна програма для людей, старших за 40 років: навчитеся впевнено працювати з комп’ютером, файлами, браузером, поштою та Google Диском.">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-name" href="#hero">Software and Computer Museum</a>
+  <nav class="site-nav" aria-label="Розділи сторінки">
+    <a href="#program">Програма</a>
+    <a href="#schedule">Розклад</a>
+    <a href="#teachers">Викладачі</a>
+    <a href="#contacts">Контакти</a>
+  </nav>
+  <a class="phone" href="tel:+380675394095"><span class="phone-label">Телефон: </span>067 539 40 95</a>
+  <!-- Англійської версії ще немає: замінити #hero на її адресу -->
+  <span class="lang"><b>УКР</b> / <a href="#hero" lang="en" aria-label="EN, English version">EN</a></span>
+</header>
+
+<main>
+
+<!-- Блок 1. Перший екран -->
+<section class="hero" id="hero" aria-labelledby="hero-title">
+  <div class="hero-text">
+    <div class="stack">
+      <h1 id="hero-title">Базова комп’ютерна грамотність, 1&nbsp;курс</h1>
+      <p>Безкоштовна програма для людей, старших за 40 років: навчитеся впевнено працювати з комп’ютером, файлами, браузером, поштою та Google Диском.</p>
+    </div>
+    <dl class="facts">
+      <dt>Початок</dt><dd>2 березня 2027 року</dd>
+      <dt>Тривалість</dt><dd>16&nbsp;занять по 1&nbsp;годині 30&nbsp;хвилин</dd>
+      <dt>Формат</dt><dd>Онлайн або в музеї</dd>
+      <dt>Вартість</dt><dd>Безкоштовно</dd>
+    </dl>
+    <div class="hero-action">
+      <a class="event-button" href="#contacts">Записатися</a>
+      <span class="seats">У групі 5–8 людей</span>
+    </div>
+  </div>
+  <figure class="hero-photo">
+    <img src="images/hero.jpg" width="1280" height="960" alt="Зала музею: уздовж стін вітрини з комп’ютерами різних років, на стільниці позначено десятиліття">
+    <figcaption>Зала Software and Computer Museum</figcaption>
+  </figure>
+</section>
+
+<!-- Блок 2. Програма -->
+<section class="section program" id="program" aria-labelledby="program-title">
+  <div class="stack">
+    <h2 id="program-title">Програма</h2>
+    <p>16&nbsp;занять, по 1&nbsp;годині 30&nbsp;хвилин кожне. Попередня підготовка не потрібна.</p>
+  </div>
+  <ol class="lessons" role="list">
+    <li>
+      <span class="lesson-number">1</span>
+      <div>
+        <h3>Робота комп’ютера</h3>
+        <p>Дізнаєтеся, з чого складається комп’ютер. Навчитеся вмикати й вимикати його, працювати з мишею, клавіатурою та вікнами програм.</p>
+      </div>
+    </li>
+    <li>
+      <span class="lesson-number">2</span>
+      <div>
+        <h3>Файлова система</h3>
+        <p>Створите власні папки для документів і фото. Навчитеся зберігати, називати, переносити й швидко знаходити файли.</p>
+      </div>
+    </li>
+    <li>
+      <span class="lesson-number">3</span>
+      <div>
+        <h3>Браузер</h3>
+        <p>Відкриватимете потрібні сайти, шукатимете інформацію та зберігатимете корисні сторінки. Навчитеся розпізнавати підозрілі посилання.</p>
+      </div>
+    </li>
+    <li>
+      <span class="lesson-number">4</span>
+      <div>
+        <h3>Електронна пошта</h3>
+        <p>Створите поштову скриньку й надішлете листа з фото або документом. Навчитеся відрізняти шахрайські листи.</p>
+      </div>
+    </li>
+    <li>
+      <span class="lesson-number">5</span>
+      <div>
+        <h3>Google Диск</h3>
+        <p>Збережете файли в інтернеті, щоб відкривати їх з будь-якого пристрою. Створите документ і поділитеся ним з рідними чи колегами.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+<!-- Блок 3. Розклад. На телефоні таблиця показана списком, role зберігають її будову для програм читання з екрана -->
+<section class="section schedule" id="schedule" aria-labelledby="schedule-title">
+  <div class="stack">
+    <h2 id="schedule-title">Розклад</h2>
+    <p>Перше заняття 2&nbsp;березня 2027&nbsp;року.</p>
+  </div>
+  <table role="table" aria-labelledby="schedule-title">
+    <thead role="rowgroup">
+      <tr role="row">
+        <th role="columnheader" scope="col">Заняття</th>
+        <th role="columnheader" scope="col">Тема</th>
+        <th role="columnheader" scope="col">Тривалість заняття</th>
+        <th role="columnheader" scope="col">Формат</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <th role="rowheader" scope="row">1–3</th>
+        <td role="cell" class="topic">Робота комп’ютера</td>
+        <td role="cell">1&nbsp;година 30&nbsp;хвилин</td>
+        <td role="cell">Онлайн або в музеї</td>
+      </tr>
+      <tr role="row">
+        <th role="rowheader" scope="row">4–7</th>
+        <td role="cell" class="topic">Файлова система</td>
+        <td role="cell">1&nbsp;година 30&nbsp;хвилин</td>
+        <td role="cell">Онлайн або в музеї</td>
+      </tr>
+      <tr role="row">
+        <th role="rowheader" scope="row">8–10</th>
+        <td role="cell" class="topic">Браузер</td>
+        <td role="cell">1&nbsp;година 30&nbsp;хвилин</td>
+        <td role="cell">Онлайн або в музеї</td>
+      </tr>
+      <tr role="row">
+        <th role="rowheader" scope="row">11–13</th>
+        <td role="cell" class="topic">Електронна пошта</td>
+        <td role="cell">1&nbsp;година 30&nbsp;хвилин</td>
+        <td role="cell">Онлайн або в музеї</td>
+      </tr>
+      <tr role="row">
+        <th role="rowheader" scope="row">14–16</th>
+        <td role="cell" class="topic">Google Диск</td>
+        <td role="cell">1&nbsp;година 30&nbsp;хвилин</td>
+        <td role="cell">Онлайн або в музеї</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- Блок 4. Викладачі -->
+<section class="section teachers" id="teachers" aria-labelledby="teachers-title">
+  <div class="stack">
+    <h2 id="teachers-title">Викладачі</h2>
+    <p>Навчають фахівці своєї справи: пояснюють доступно й послідовно.</p>
+  </div>
+</section>
+
+<!-- Блок 5. Контакти -->
+<section class="section contacts" id="contacts" aria-labelledby="contacts-title">
+  <div class="contacts-text">
+    <div class="stack">
+      <h2 id="contacts-title">Контакти</h2>
+      <p>Щоб записатися на курс, зателефонуйте до музею. Ми відповімо на запитання й узгодимо дату.</p>
+    </div>
+    <a class="event-button" href="tel:+380675394095">Записатися: 067 539 40 95</a>
+    <dl class="facts">
+      <dt>Адреса</dt><dd>Харків, вул. Григорія Сковороди, 79/1</dd>
+      <dt>Години</dt><dd>Вівторок–субота, 10:00–18:00</dd>
+      <dt>Пошта</dt><dd><a href="mailto:contact@sncmuseum.org">contact@sncmuseum.org</a></dd>
+      <dt>Вхід</dt><dd>Гуртожиток ХПІ «Гігант». Є пандус.</dd>
+    </dl>
+  </div>
+  <iframe class="map" title="Карта: як дістатися до музею" loading="lazy" allowfullscreen src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2563.188552623948!2d36.2180613156383!3d50.026562625697935!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4127a13661e2d187%3A0x2dd29ae821c5804d!2sSoftware+and+Computer+Museum!5e0!3m2!1suk!2sua!4v1514370274131"></iframe>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <span>Software and Computer Museum, Харків</span>
+  <a href="https://sncmuseum.org/">На головну музею: sncmuseum.org</a>
+</footer>
+
+</body>
+</html>

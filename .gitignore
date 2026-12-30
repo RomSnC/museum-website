@@ -1,0 +1,19 @@
+# Внутрішні робочі документи
+/handoff.md
+/ТЗ*.md
+
+# Знімок таблиці з нотатками, не експонат
+/images/exhibits/Screenshot_2.png
+
+# Особисті налаштування Claude Code
+/.claude/settings.local.json
+
+# Паролі та ключі
+.env
+.env.*
+!.env.example
+
+# Службові файли Windows і macOS
+Thumbs.db
+desktop.ini
+.DS_Store
